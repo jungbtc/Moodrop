@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 // Browser smoke test with an isolated Chrome for Testing profile. No account, no live board.
 const {chromium} = require('playwright');
 const assert = require('node:assert/strict');

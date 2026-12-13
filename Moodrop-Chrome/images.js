@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 // Only fetch the Pinterest image CDN, even if the board contains third-party URLs.
 const BYTE_LIMIT = 64 * 1024 * 1024;
 const SIZE_PATH = /^\/[0-9]{2,5}x(?:[0-9]{2,5})?(?:_[a-z]+)?\/((?:[a-f0-9]{2}\/){3}[a-f0-9]{20,64}\.(?:jpe?g|webp|gif|png|avif))$/i;

@@ -3,7 +3,7 @@ Jungb Studio
 
 처음 한 번만 설정하기
 1. Chrome 116 이상에서 chrome://extensions 를 열고 개발자 모드를 켜세요.
-2. ‘압축해제된 확장 프로그램을 로드합니다’를 누르고 manifest.json이 있는 Moodrop-Chrome 폴더를 선택하세요. ZIP으로 받았다면 먼저 압축을 풀어 주세요.
+2. ‘압축해제된 확장 프로그램 로드’를 누르고 manifest.json이 있는 Moodrop-Chrome 폴더를 선택하세요. ZIP으로 받았다면 먼저 압축을 풀어 주세요.
 3. Chrome 툴바의 퍼즐 모양 메뉴에서 ‘Moodrop – Pinterest 이미지와 무드보드 저장’을 고정하세요. 확장 프로그램을 쓰는 동안 폴더를 옮기거나 삭제하지 마세요.
 
 저장하기
@@ -19,3 +19,8 @@ Jungb Studio
 • 한 번에 최대 4,000개 핀을 읽어요. 파일 한 장은 최대 64MB, 한 번에 받을 수 있는 이미지는 합계 768MB예요. 매우 긴 무드보드는 한 변 16,384px, 전체 4,800만 화소 이내로 자동 축소해요. 너무 길면 여러 번 나눠 저장해 주세요.
 • 이미지는 Pinterest 이미지 서버(i.pinimg.com)에서 직접 받아요. 핀 선택, ZIP 생성, JPG 합성은 이 기기에서 처리합니다. 별도 계정, 보조 앱, 분석 서버를 사용하지 않아요.
 • 이용 권한이 있는 이미지만 저장하세요. Moodrop은 Pinterest의 공식 확장 프로그램이 아닙니다.
+
+라이선스
+Moodrop은 GNU General Public License 버전 3 전용(GPL-3.0-only)으로 배포됩니다. 이 라이선스에 따라 소프트웨어를 수정하고 재배포할 수 있습니다. 관련 법령이 허용하는 범위에서 보증 없이 제공됩니다.
+전문은 이 폴더의 LICENSE.txt에서 확인하세요.
+소스 코드 https://github.com/jungbtc/Moodrop

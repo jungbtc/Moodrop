@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 // Keep the backing bitmap below 192 MB and leave room for JPEG encoding.
 const MAX_SIDE = 16384;
 const MAX_PIXELS = 48_000_000;

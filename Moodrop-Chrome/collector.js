@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 globalThis.MoodropCollector = (function (command) {
     'use strict';
     // Run in the main frame's isolated content world. No network, cookies or page state APIs.

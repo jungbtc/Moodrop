@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 import { scanTab } from './scan.js';
 import { thumbnailURL } from './images.js';
 import { planBoard } from './board.js';

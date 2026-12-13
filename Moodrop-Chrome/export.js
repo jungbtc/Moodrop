@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 import { fetchImage } from './images.js';
 import { planBoard, renderBoard } from './board.js';
 import { Zip } from './zip.js';

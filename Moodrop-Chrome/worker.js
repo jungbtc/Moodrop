@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 // The action grants activeTab for this page. Pin data lives only in the panel.
 chrome.action.onClicked.addListener(async tab => {
   await chrome.sidePanel.open({ windowId: tab.windowId });

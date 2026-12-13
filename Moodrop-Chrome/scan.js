@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 // Keep the tab grant narrow. Only run the existing collector on an HTTPS Pinterest page.
 const pinterest = /(^|\.)pinterest\.(?:com|ca|cl|at|ch|de|es|fr|ie|it|jp|pt|se|dk|nz|ru|ph|pl|hu|no|fi|in|id|be|nl|cz|sk|ro|gr|kr|tw|co\.(?:uk|kr|nz|in|za|id|jp)|com\.(?:au|br|mx|pt|tr|tw|ph|co|ar|vn))$/i;
 const openBoard = 'Pinterest에서 보드나 섹션, 개별 핀을 열고 Moodrop 아이콘을 눌러 주세요.';

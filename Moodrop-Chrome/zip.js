@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 // Photos are already compressed. ZIP method 0 stores each Blob unchanged.
 const crcTable = Uint32Array.from({length: 256}, (_, value) => {
   for (let i = 0; i < 8; i++) value = (value >>> 1) ^ ((value & 1) ? 0xedb88320 : 0);

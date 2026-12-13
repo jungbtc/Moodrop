@@ -1,0 +1,18 @@
+build/
+node_modules/
+.DS_Store
+
+# The original macOS app and its companion helper share this local workspace.
+/ChromeHelper/
+/DEVELOPMENT.md
+/Icon.swift
+/ImageLoaderTests/
+/Info.plist
+/Muse/
+/Readme.txt
+/Tests/
+/browser-tests/
+/build.sh
+/check.sh
+/collector-tests/
+/renderer-tests/

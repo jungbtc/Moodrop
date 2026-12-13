@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Moodrop – Pinterest 이미지와 무드보드 저장",
+  "short_name": "Moodrop",
+  "description": "Pinterest 보드에서 핀을 골라 개별 이미지, ZIP 또는 한 장의 JPG 무드보드로 저장하세요.",
+  "version": "2.0.0",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "scripting", "sidePanel"],
+  "host_permissions": ["https://i.pinimg.com/*"],
+  "background": { "service_worker": "worker.js" },
+  "side_panel": { "default_path": "panel.html" },
+  "action": { "default_title": "Moodrop으로 현재 보드 열기" },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; connect-src https://i.pinimg.com; img-src 'self' https://i.pinimg.com blob:; base-uri 'none'"
+  }
+}
